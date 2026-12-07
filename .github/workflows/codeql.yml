@@ -26,7 +26,7 @@ jobs:
           persist-credentials: false
 
       - name: Inicializar CodeQL
-        uses: github/codeql-action/init@800a1d8701a65d150a672fef0923dbf2660a62ec # v4
+        uses: github/codeql-action/init@7bac640ac6f64ac363059485c29a32930e1abf66 # v4
         with:
           languages: ${{ matrix.language }}
           build-mode: none
@@ -34,7 +34,7 @@ jobs:
 
       - name: Analizar y publicar en Code scanning
         id: analyze
-        uses: github/codeql-action/analyze@800a1d8701a65d150a672fef0923dbf2660a62ec # v4
+        uses: github/codeql-action/analyze@7bac640ac6f64ac363059485c29a32930e1abf66 # v4
         with:
           category: /language:${{ matrix.language }}
           output: ${{ runner.temp }}/codeql-results
